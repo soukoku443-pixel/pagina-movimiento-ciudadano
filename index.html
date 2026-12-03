@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movimiento Ciudadano</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo-container">
+            <img src="media/Logo mov.jpeg" alt="Logo MC">
+            <span class="logo-text">MOVIMIENTO<br><strong>CIUDADANO</strong></span>
+        </div>
+        
+        <div class="hamburger" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </div>
+
+        <nav class="nav-menu" id="navMenu">
+            <a href="index.html" class="activa">Inicio</a>
+            <a href="nuestra_gente.html">Nuestra Gente</a>
+            <a href="publicidad.html">Publicidad</a>
+        </nav>
+    </header>
+
+    <div class="portada-principal"></div>
+
+    <section id="valores">
+
+        <div class="encabezado-valores">
+            <span class="subtitulo-valores">Los principios que rigen nuestro compromiso con la ciudadanía.</span>
+            <h2>Nuestros valores</h2>
+        </div>
+
+        <div class="carrusel">
+
+            <button type="button" class="btn-carrusel izq" onclick="moverValores(-1)" aria-label="Anterior">&#10094;</button>
+
+            <div class="carrusel-valores" id="carruselValores">
+
+                <article class="tarjeta-valor">
+                    <h3>Responsabilidad</h3>
+                    <p>Uso eficiente y honesto de los recursos públicos, rindiendo cuentas claras en cada acción de gobierno.</p>
+                </article>
+
+                <article class="tarjeta-valor">
+                    <h3>Justicia</h3>
+                    <p>Garantizar la igualdad de oportunidades y el respeto a los derechos humanos de todos los michoacanos.</p>
+                </article>
+
+                <article class="tarjeta-valor">
+                    <h3>Compromiso</h3>
+                    <p>Cumplir la palabra dada y trabajar incansablemente por el bienestar de las familias de Michoacán.</p>
+                </article>
+
+                <article class="tarjeta-valor">
+                    <h3>Transparencia</h3>
+                    <p>Promover la apertura y el acceso a la información pública, fomentando la participación ciudadana en la toma de decisiones.</p>
+                </article>
+
+                <article class="tarjeta-valor">
+                    <h3>Inclusión</h3>
+                    <p>Crear políticas públicas que no dejen a nadie atrás, respetando la diversidad y apoyando a los grupos vulnerables.</p>
+                </article>
+
+                <article class="tarjeta-valor">
+                    <h3>Solidaridad</h3>
+                    <p>Fomentar la empatía y el apoyo mutuo, construyendo una comunidad fuerte que se levanta junta ante las adversidades.</p>
+                </article>
+
+                <article class="tarjeta-valor">
+                    <h3>Innovación</h3>
+                    <p>Implementar tecnología y nuevas ideas para modernizar el gobierno y resolver los problemas de la gente de forma eficiente.</p>
+                </article>
+
+            </div>
+
+            <button type="button" class="btn-carrusel der" onclick="moverValores(1)" aria-label="Siguiente">&#10095;</button>
+
+        </div>
+
+    </section>
+
+    <section id="perfil">
+        <div class="perfil-contenedor">
+            
+            <!-- TARJETA CLICKEABLE DEL CANDIDATO -->
+            <div class="tarjeta-candidato" id="tarjetaCandidato" onclick="alternarInfoCandidato()" role="button" tabindex="0" aria-expanded="false">
+                <div class="tarjeta-cabecera">
+                    <span class="etiqueta-perfil">Conoce al Candidato</span>
+                    <h2>Gustavo Páramo</h2>
+                    <p class="indicador-clic" id="textoIndicador">Haz clic en la tarjeta para ver más información ▼</p>
+                </div>
+
+                <div class="marco-foto">
+                    <img src="media/foto principal.png" alt="Gustavo Páramo - Candidato a gobernador de Michoacán" class="foto-candidato">
+                </div>
+
+                
+                <div class="info-desplegable" id="infoCandidato" onclick="event.stopPropagation()">
+                    <div class="info-contenido">
+                        <h3> Gustavo Páramo</h3>
+                        <p>
+                            Un joven preparado, con visión y compromiso
+                            Gustavo Páramo es un joven michoacano de 31 años, originario de La Piedad y residente en Morelia desde hace 12 años. Es egresado con mención honorífica de la Licenciatura en Derecho por la Universidad Michoacana de San Nicolás de Hidalgo (UMSNH) y cuenta con una segunda licenciatura en Economía por el Instituto Tecnológico Autónomo, con enfoque en finanzas públicas y desarrollo regional.
+
+
+                            Ha complementado su formación con un Diplomado en Políticas Públicas y Gobierno Abierto en el CIDE (modalidad ejecutiva) y domina el inglés a nivel avanzado (C1). Su compromiso es construir un Michoacán con más oportunidades, seguridad y desarrollo para todas y todos.
+                        </p>
+
+                        <h3> Formación</h3>
+                        <p>
+                            Licenciatura en Derecho
+                            UMSNH <br>
+                            Licenciatura en Economía
+                            ITAM
+                        </p>
+
+                        <h4>Trayectoria</h4>
+                        <ul>
+                            <li><strong>Coordinación de Vinculación Juvenil y Experimento en Michoacán
+                            Movimiento Ciudadano | 2023</strong> Impulsó más de 40 foros ciudadanos en colonias y tenencias de Morelia para recopilar propuestas en materia de primer empleo y seguridad barrial..</li>
+
+                            <li><strong>Asesor Legislativo en Materia Económica Presupuestal
+                            Congreso del Estado de Michoacán | 2021 - 2023</strong>Participó en el análisis de paquetes fiscales municipales y redactó iniciativas enfocadas en la simplificación administrativa para micro y pequeñas empresas.</li>
+
+                            <li><strong>Cofundador y Consultor en "Nexo Legal y Financiero"
+                            Morelia, Mich. | 2022 - 2024</strong> Despacho boutique dedicado a brindar asesoría fiscal, constitución legal y planes de negocios a jóvenes emprendedores y comercios locales de la capital.</li>
+
+                            <li><strong>Fundador de la Asociación Civil "Morelia Camina"
+                            2019 - Actualidad</strong> Colectivo ciudadano dedicado al rescate de espacios públicos, reforestaciones urbanas en zonas como Río Chiquito y auditoría ciudadana sobre rutas de transporte público.</li>
+                        </ul>
+
+                        <button type="button" class="btn-cerrar-info" onclick="alternarInfoCandidato()">
+                            Cerrar información ▲
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="redes-sociales">
+                <a href="https://www.facebook.com/share/1KD9s7iBw6/" target="_blank" aria-label="Facebook">
+                    <img src="media/logo facebook naranja.png" alt="Facebook">
+                </a>
+                <a href="https://www.instagram.com/gustavo_paramomich?bqrl=MWszcGNvZGl2MXQxZw==" target="_blank" aria-label="Instagram">
+                    <img src="media/logo instagram naranja.png" alt="Instagram">
+                </a>
+                <a href="https://www.tiktok.com/@gustavo.pramo8?_r=1&_t=ZS-9BakjehfUWr" target="_blank" aria-label="TikTok">
+                    <img src="media/logo tiktok naranja.png" alt="TikTok">
+                </a>
+            </div>
+
+            <div class="contacto-telefono">
+                <span class="contacto-etiqueta">Contacto Directo</span>
+                <div class="btn-telefono">
+                    <span class="icono-tel">📞</span>
+                    <span class="numero-tel">443 874 6090</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="mision-vision">
+        <div class="mision-vision-contenedor">
+            
+            <article class="tarjeta-mv">
+                <div class="icono-mv">
+                    <img src="media/icono mision.png" alt="Icono Misión">
+                </div>
+                <h3>Misión</h3>
+                <p>
+                    Construir un Michoacán próspero, seguro y equitativo, impulsando el desarrollo económico local, garantizando el acceso a servicios básicos de calidad como el agua, y generando oportunidades reales para los jóvenes mediante un gobierno cercano, transparente y con visión de futuro
+                </p>
+            </article>
+
+            <article class="tarjeta-mv">
+                <div class="icono-mv">
+                    <img src="media/icono vision.png" alt="Icono Visión">
+                </div>
+                <h3>Visión</h3>
+                <p>
+                    Consolidar a Michoacán como un referente nacional en desarrollo sostenible, inclusión social e innovación gubernamental para el año 2030, logrando que cada familia viva con tranquilidad, que los jovenes construyan su futuro en su tierra, y que la transparencia sea el pilar de la confianza ciudadana.
+                </p>
+            </article>
+
+        </div>
+    </section>
+
+    <section id="propuestas">
+        <div class="propuestas-contenedor">
+            <div class="encabezado-propuestas">
+                <span class="etiqueta-propuestas">Plan de Acción por Michoacán</span>
+                <h2>Propuestas de Campaña</h2>
+                <p>Selecciona cada eje para conocer los detalles y cómo lo haremos realidad.</p>
+            </div>
+
+            <div class="grid-propuestas">
+
+                <article class="tarjeta-propuesta" onclick="alternarPropuesta(this)">
+                    <div class="propuesta-top">
+                        <span class="numero-propuesta">01</span>
+                        <span class="pilar-propuesta">Seguridad inteligente + confianza</span>
+                    </div>
+                    <h3>Escudo Vecinal y Cero Extorsión</h3>
+                    <blockquote class="gancho-propuesta">
+                        “Que trabajar y abrir tu negocio en Michoacán no cueste un impuesto ilegal.”
+                    </blockquote>
+
+                    <div class="propuesta-detalle">
+                        <div class="detalle-bloque">
+                            <h4>La propuesta</h4>
+                            <p>Crear unidades especializadas contra la extorsión, el cobro de piso y el fraude digital, acompañadas de un sistema de alerta vecinal geolocalizado conectado a C5 y policías de proximidad evaluados por colonia.</p>
+                        </div>
+                        <div class="detalle-bloque innovacion">
+                            <h4>Por qué es innovadora</h4>
+                            <p>Cambia el enfoque reactivo por prevención focalizada y medición pública de tiempos de respuesta.</p>
+                        </div>
+                    </div>
+
+                    <span class="accion-propuesta">Leer propuesta completa +</span>
+                </article>
+
+
+                <article class="tarjeta-propuesta" onclick="alternarPropuesta(this)">
+                    <div class="propuesta-top">
+                        <span class="numero-propuesta">02</span>
+                        <span class="pilar-propuesta">Sostenibilidad con rentabilidad</span>
+                    </div>
+                    <h3>Agua Viva y Campo Sin Tala</h3>
+                    <blockquote class="gancho-propuesta">
+                        “Cuidar el agua y el bosque es proteger la cosecha de tu familia.”
+                    </blockquote>
+
+                    <div class="propuesta-detalle">
+                        <div class="detalle-bloque">
+                            <h4>La propuesta</h4>
+                            <p>En lugar de inundar la parcela y desperdiciar mucha agua, el gobierno apoya al productor con sistemas modernos (como riego por goteo) para darle a cada planta solo el agua exacta que necesita y construir ollas de agua, represas pequeñas o techos especiales para guardar el agua de lluvia y usarla cuando haya sequía; todo esto ligado a un sello estatal de Origen Sustentable para productores agrícolas y forestales, que dé acceso a mejor financiamiento y mercados a quienes cumplan metas de reforestación y cuidado del agua.</p>
+                        </div>
+                        <div class="detalle-bloque innovacion">
+                            <h4>Por qué es innovadora</h4>
+                            <p>Vincula conservación ambiental (como cuencas y zonas boscosas) con ingreso directo para el productor, evitando que lo ambiental se vea como un freno económico.</p>
+                        </div>
+                    </div>
+
+                    <span class="accion-propuesta">Leer propuesta completa +</span>
+                </article>
+
+
+                <article class="tarjeta-propuesta" onclick="alternarPropuesta(this)">
+                    <div class="propuesta-top">
+                        <span class="numero-propuesta">03</span>
+                        <span class="pilar-propuesta">Oportunidad juvenil y familiar</span>
+                    </div>
+                    <h3>Michoacán Conecta: Empleo, Oficios y Remesas Productivas</h3>
+                    <blockquote class="gancho-propuesta">
+                        “Que quedarse en tu tierra sea una oportunidad, no una resignación.”
+                    </blockquote>
+
+                    <div class="propuesta-detalle">
+                        <div class="detalle-bloque">
+                            <h4>La propuesta</h4>
+                            <p>Red de centros de capacitación rápida en oficios técnicos, logística, manufactura y habilidades digitales, en alianza con empresas y cámaras locales, sumada a un esquema de coinversión para que migrantes y familias conviertan remesas en negocios locales con acompañamiento técnico.</p>
+                        </div>
+                        <div class="detalle-bloque innovacion">
+                            <h4>Por qué es innovadora</h4>
+                            <p>Atiende tanto al joven que busca su primer empleo formal como a las familias que dependen de remesas.</p>
+                        </div>
+                    </div>
+
+                    <span class="accion-propuesta">Leer propuesta completa +</span>
+                </article>
+
+
+                <article class="tarjeta-propuesta" onclick="alternarPropuesta(this)">
+                    <div class="propuesta-top">
+                        <span class="numero-propuesta">04</span>
+                        <span class="pilar-propuesta">Transparencia y participación real</span>
+                    </div>
+                    <h3>Gobierno Abierto en tu Bolsillo</h3>
+                    <blockquote class="gancho-propuesta">
+                        “Tu dinero, tus calles y tus decisiones a la vista de todos.”
+                    </blockquote>
+
+                    <div class="propuesta-detalle">
+                        <div class="detalle-bloque">
+                            <h4>La propuesta</h4>
+                            <p>Un tablero ciudadano digital y presencial (en plazas y módulos comunitarios) con el gasto público desglosado por municipio, avance de obra pública con fotografía y fechas, y presupuesto participativo para proyectos comunitarios.</p>
+                        </div>
+                        <div class="detalle-bloque innovacion">
+                            <h4>Por qué es innovadora</h4>
+                            <p>Convierte la transparencia —un tema muchas veces árido— en una herramienta práctica de control ciudadano y mejora de barrios.</p>
+                        </div>
+                    </div>
+
+                    <span class="accion-propuesta">Leer propuesta completa +</span>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <script>
+        function moverValores(direccion) {
+            const carrusel = document.getElementById('carruselValores');
+            const desplazamiento = 490;
+            carrusel.scrollBy({
+                left: direccion * desplazamiento,
+                behavior: 'smooth'
+            });
+        }
+
+        function alternarInfoCandidato() {
+            const tarjeta = document.getElementById('tarjetaCandidato');
+            const indicador = document.getElementById('textoIndicador');
+            const abierta = tarjeta.classList.toggle('abierta');
+            
+            tarjeta.setAttribute('aria-expanded', abierta);
+            indicador.textContent = abierta 
+                ? 'Haz clic para ocultar información ▲' 
+                : 'Haz clic en la tarjeta para ver más información ▼';
+        }
+
+        function alternarPropuesta(tarjeta) {
+            const abierta = tarjeta.classList.toggle('abierta');
+            const indicador = tarjeta.querySelector('.accion-propuesta');
+            if (indicador) {
+                indicador.textContent = abierta ? 'Ocultar detalles −' : 'Leer propuesta completa +';
+            }
+        }
+
+        function toggleMenu() {
+            document.getElementById('navMenu').classList.toggle('active');
+        }
+
+    </script>
+
+</body>
+</html>

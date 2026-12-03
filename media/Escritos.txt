@@ -1,0 +1,89 @@
+Mision:
+Construir un Michoacán próspero, seguro y equitativo, impulsando el desarrollo económico local, garantizando el acceso a servicios básicos de calidad como el agua, y generando oportunidades reales para los jóvenes mediante un gobierno cercano, transparente y con visión de futuro
+
+Visión:
+Consolidar a Michoacán como un referente nacional en desarrollo sostenible, inclusión social e innovación gubernamental para el año 2030, logrando que cada familia viva con tranquilidad, que los jovenes construyan su futuro en su tierra, y que la transparencia sea el pilar de la confianza ciudadana.
+
+
+VALORES:
+Nuestros Valores
+Los principios que rigen nuestro compromiso con la ciudadanía.
+
+Responsabilidad
+Uso eficiente y honesto de los recursos públicos, rindiendo cuentas claras en cada acción de gobierno.
+
+Justicia
+Garantizar la igualdad de oportunidades y el respeto a los derechos humanos de todos los michoacanos.
+
+Compromiso
+Cumplir la palabra dada y trabajar incansablemente por el bienestar de las familias de Michoacán.
+
+Transparencia
+Un gobierno de puertas abiertas, donde la información sea accesible y el combate a la corrupción sea prioridad.
+
+Inclusión
+Crear políticas públicas que no dejen a nadie atrás, respetando la diversidad y apoyando a los grupos vulnerables.
+
+Solidaridad
+Fomentar la empatía y el apoyo mutuo, construyendo una comunidad fuerte que se levanta junta ante las adversidades.
+
+Innovación
+Implementar tecnología y nuevas ideas para modernizar el gobierno y resolver los problemas de la gente de forma eficiente.
+
+
+
+INFO CANDIDATO:
+Esto va en la info del candidato
+Un joven preparado, con visión y compromiso
+Gustavo Páramo es un joven michoacano de 31 años, originario de La Piedad y residente en Morelia desde hace 12 años. Es egresado con mención honorífica de la Licenciatura en Derecho por la Universidad Michoacana de San Nicolás de Hidalgo (UMSNH) y cuenta con una segunda licenciatura en Economía por el Instituto Tecnológico Autónomo, con enfoque en finanzas públicas y desarrollo regional.
+
+
+Ha complementado su formación con un Diplomado en Políticas Públicas y Gobierno Abierto en el CIDE (modalidad ejecutiva) y domina el inglés a nivel avanzado (C1). Su compromiso es construir un Michoacán con más oportunidades, seguridad y desarrollo para todas y todos.
+
+Datos Generales
+Nombre: Gustavo Páramo
+Cargo al que aspira: Gobernador de Michoacán
+Partido: Movimiento Ciudadano
+Edad: 31 años
+Origen: La Piedad, Michoacán
+Residencia: Morelia (12 años)
+Estado civil: Soltero
+Formación y Trayectoria
+Licenciatura en Derecho
+UMSNH
+
+Universidad Michoacana de San Nicolás de Hidalgo. Egresado con mención honorífica.
+
+Licenciatura en Economía
+ITAM
+
+Instituto Tecnológico Autónomo. Enfoque en finanzas públicas y desarrollo regional.
+
+Coordinación de Vinculación Juvenil y Experimento en Michoacán
+Movimiento Ciudadano | 2023
+Impulsó más de 40 foros ciudadanos en colonias y tenencias de Morelia para recopilar propuestas en materia de primer empleo y seguridad barrial.
+
+Asesor Legislativo en Materia Económica Presupuestal
+Congreso del Estado de Michoacán | 2021 - 2023
+Participó en el análisis de paquetes fiscales municipales y redactó iniciativas enfocadas en la simplificación administrativa para micro y pequeñas empresas.
+
+Cofundador y Consultor en "Nexo Legal y Financiero"
+Morelia, Mich. | 2022 - 2024
+Despacho boutique dedicado a brindar asesoría fiscal, constitución legal y planes de negocios a jóvenes emprendedores y comercios locales de la capital.
+
+Fundador de la Asociación Civil "Morelia Camina"
+2019 - Actualidad
+Colectivo ciudadano dedicado al rescate de espacios públicos, reforestaciones urbanas en zonas como Río Chiquito y auditoría ciudadana sobre rutas de transporte público.
+
+Comandos para cargar git:
+git init
+git add .
+git commit -m "Primera version web Movimiento Ciudadano"
+git branch -M main
+git remote add origin https://github.com/TU_USUARIO/NOMBRE_REPO.git
+git push -u origin main
+
+Comandos para desplegar en Vercel:
+git add .
+git commit -m "Agregar seccion de publicidad"
+git push

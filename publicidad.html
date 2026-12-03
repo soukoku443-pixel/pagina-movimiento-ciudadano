@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Campaña Ciudadana 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style_publi.css">
+</head>
+<body>
+
+
+<header class="navbar">
+    <div class="logo-container">
+      <img src="media/Logo mov.jpeg" alt="Logo MC">
+      <span class="logo-text">MOVIMIENTO<br><strong>CIUDADANO</strong></span>
+    </div>
+
+    <div class="hamburger" onclick="toggleMenu()">
+      <i class="fas fa-bars"></i>
+    </div>
+
+    <nav class="nav-menu" id="navMenu">
+      <a href="index.html">Inicio</a>
+      <a href="nuestra_gente.html">Nuestra Gente</a>
+      <a href="publicidad.html" class="activa">Publicidad</a>
+    </nav>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero wrap" id="inicio">
+
+    <div class="hero-text">
+      <span class="etiqueta">Movimiento Ciudadano</span>
+      <h1>Campaña Ciudadana <span>2026</span></h1>
+      <p class="lead">Lo nuevo apenas comienza. <strong>Hagámoslo juntos.</strong></p>
+      <p class="texto">
+        Es momento de dejar atrás la vieja política. Con ideas frescas, energía
+        ciudadana y soluciones reales, vamos a transformar nuestra ciudad.
+      </p>
+    </div>
+
+    <div class="media-col">
+
+      <!-- ===== VIDEO CON PORTADA DE ESTRELLA ===== -->
+      <div class="video-slot" id="videoContainer">
+        <!-- REEMPLAZA TU_ID_DE_VIDEO por el enlace real de tu video -->
+        <div class="video-cover" id="videoCover" data-video="https://youtu.be/Dr_VI_nBDE4?si=mNMrXOTAm-JNTVrJ">
+          <div class="star">★</div>
+          <p>Ver video de campaña</p>
+          <small>Haz clic para reproducir</small>
+        </div>
+      </div>
+
+      <!-- ===== AUDIO PROPIO (naranja) ===== -->
+      <div class="audio-slot">
+        <div class="icono">🎧</div>
+        <div class="info">
+          <strong>Audio propio</strong>
+          <audio controls src="media/audio.mpeg" style="width:100%; margin-top:10px;">
+            Tu navegador no soporta audio.
+          </audio>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ 4 EJES CON TUS IMÁGENES ============ -->
+  <section class="ejes" id="publicidad">
+    <div class="wrap">
+      <h2 class="section-title">4 Ejes para Transformar Nuestra Ciudad</h2>
+
+      <div class="flyers-grid">
+        <!-- REEMPLAZA EL "SRC" POR LA RUTA DE TU IMAGEN -->
+        <div class="img-ph">
+          <img src="media/Flyer 1.png" alt="Flyer 1">
+        </div>
+        <div class="img-ph">
+          <img src="media/Flyer 2.png" alt="Flyer 2">
+        </div>
+        <div class="img-ph">
+          <img src="media/Flyer 3.png" alt="Flyer 3">
+        </div>
+        <div class="img-ph">
+          <img src="media/Flyer 4.png" alt="Flyer 4">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CARTELES PUBLICITARIOS ============ -->
+  <section class="carteles">
+    <div class="wrap">
+      <h2 class="section-title">Carteles Publicitarios</h2>
+      <div class="grid-3">
+        <div class="img-ph">
+          <img src="media/Publicidad 1.jpeg" alt="Cartel 1">
+        </div>
+        <div class="img-ph">
+          <img src="media/Publicidad 2.jpeg" alt="Cartel 2">
+        </div>
+        <div class="img-ph">
+          <img src="media/Publicidad 3.jpeg" alt="Cartel 3">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ VOTA AHORA ============ -->
+  <section class="vota">
+    <div class="wrap">
+      <h2 class="section-title">Vota Ahora</h2>
+      <div class="grid-3">
+        <div class="img-ph">
+          <img src="media/Vota 1.jpeg" alt="Vota 1">
+        </div>
+        <div class="img-ph">
+          <img src="media/Vota 2.jpeg" alt="Vota 2">
+        </div>
+        <div class="img-ph">
+          <img src="media/Vota 3.jpeg" alt="Vota 3">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RUTAS ============ -->
+  <section class="rutas">
+    <div class="wrap">
+      <h2 class="section-title">Rutas</h2>
+      <div class="grid-1">
+        <div class="img-ph">
+          <img src="media/combi pu.jpeg" alt="Ruta">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SCRIPT PARA VIDEO ============ -->
+  <script>
+    document.getElementById('videoCover').addEventListener('click', function() {
+      const link = this.dataset.video;
+      if (!link || link.includes('TU_ID_DE_VIDEO')) {
+        alert('Agrega tu enlace de YouTube en data-video');
+        return;
+      }
+
+      let videoId = '';
+      const patterns = [
+        /(?:youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/embed\/|youtube\.com\/shorts\/)([^&?\/]+)/
+      ];
+      for (const pattern of patterns) {
+        const match = link.match(pattern);
+        if (match) { videoId = match[1]; break; }
+      }
+
+      if (!videoId) {
+        alert('Enlace de YouTube no válido');
+        return;
+      }
+
+      const container = document.getElementById('videoContainer');
+      container.innerHTML = `
+        <iframe src="https://www.youtube.com/embed/${videoId}?autoplay=1" 
+                title="Video de campaña" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen>
+        </iframe>
+      `;
+    });
+
+    function toggleMenu() {
+      document.getElementById('navMenu').classList.toggle('active');
+    }
+    
+  </script>
+
+</body>
+</html>
